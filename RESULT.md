@@ -178,3 +178,11 @@ claim の `POST` は HTTP 405 でした。管理画面でタイトルを「ロ�
 - 公開 claim GET は `text/plain` の本文末尾に、空行を挟んで選択したインライン SVG を追加します。「なし」の応答と `page:metadata` の JSON-LD 形式は従来どおりです。
 - `npm test` は既存5件と追加3件の計8件が成功しました。
 - `npm run build` は EmDash 1.7.0 で成功し、`dist/plugin.mjs`、`dist/index.mjs`、`dist/manifest.json` を生成しました。型宣言生成の処理時間に関する警告が1件ありました。
+
+## レジストリ公開（2026-12-04）
+
+- 発行者として Bluesky アカウント @makikoohashi.bsky.social を作成し、マニフェストの publisher をその DID（did:plc:2w644lzngj4j7zfg7qxujfen）に差し替えた。ライセンスは MIT、セキュリティ連絡先は ohashinaomaki@gmail.com。
+- **公開手続きは全て CLI で行った**（`emdash-plugin login` と `emdash-plugin publish`）。Web の手続き画面は存在しないため、その画面のスクリーンショットはない。唯一の Web 画面は Bluesky の OAuth 同意画面のみ。
+- バンドル上限（256KB）のため、スクリーンショット4枚を圧縮してから公開した。
+- 公開結果：@makikoohashi.bsky.social/agent-gift v0.1.0。パッケージ詳細は承認済み、リスティングの自動チェックも通過（listing-passed）。
+- 公開ページ：https://plugins.emdashcms.com/plugins/@makikoohashi.bsky.social/agent-gift （掲載直後のキャプチャを screenshots/05-registry-page.png に保存）
