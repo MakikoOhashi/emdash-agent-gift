@@ -5,7 +5,7 @@
   "description": "Advertise a plain-text gift on a selected article.",
   "sections": {
     "installation": "The EmDash admin registry requires an available plugin sandbox. On Cloudflare Workers, registry installation requires Workers Paid and a `LOADER` binding. Sites on Workers Free can register the plugin in `astro.config.mjs` under `plugins`, where it runs in the same Worker as the site.\n\nCloudflare Workers 上で EmDash の管理画面からインストールするには、Workers Paid と `LOADER` バインディングが必要です。Workers Free では、`astro.config.mjs` の `plugins` に登録して、サイトと同じ Worker 内で実行できます。",
-    "faq": "**Will every agent find the gift?** Discovery depends on the agent’s tools and the conversation. Adding a hint in the article itself — a line saying a secret gift for agents is hidden on the page — makes it much more likely to be found, so we recommend mentioning a hint in the article.\n\n**どのエージェントでもお土産を受け取れますか？** 発見できるかは、エージェントが使うツールや会話の状況によって変わります。「エージェント向けの秘密のお土産があるよ」と記事内にヒントを入れると受け取りやすくなるため、記事内にもヒントに言及することをお勧めします。"
+    "faq": "**Will every agent find the gift?** Discovery depends on the agent’s tools and the conversation. A hint in the conversation between the owner and the agent makes it much more likely to be received, so we recommend dropping a hint when you talk with your agent.\n\n**どのエージェントでもお土産を受け取れますか？** 発見できるかは、エージェントが使うツールや会話の状況によって変わります。オーナーとエージェントの会話でヒントがあると受け取りやすくなるため、会話の中で触れてみることをお勧めします。"
   },
   "publisher": "did:plc:2w644lzngj4j7zfg7qxujfen",
   "license": "MIT",
