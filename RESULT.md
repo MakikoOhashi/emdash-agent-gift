@@ -186,3 +186,10 @@ claim の `POST` は HTTP 405 でした。管理画面でタイトルを「ロ�
 - バンドル上限（256KB）のため、スクリーンショット4枚を圧縮してから公開した。
 - 公開結果：@makikoohashi.bsky.social/agent-gift v0.1.0。パッケージ詳細は承認済み、リスティングの自動チェックも通過（listing-passed）。
 - 公開ページ：https://plugins.emdashcms.com/plugins/@makikoohashi.bsky.social/agent-gift （掲載直後のキャプチャを screenshots/05-registry-page.png に保存）
+
+## 設定画面への注記（PLUGIN_TASK4）
+
+- 管理画面の設定フォーム直後に、指定文言の静的な `context` ブロックを追加しました。EmDash 1.7.0 の Block Kit ではフォーム内に `context` を配置できないため、注記は保存ボタンの下に表示されます。保存時の入力検証は従来どおりです。
+- プラグインのバージョンを 0.1.1 に更新しました。EmDash は 1.7.0 のままです。
+- `npm test` は既存8件と注記を検証する追加1件の計9件が成功しました。
+- `npm run build` は成功し、`dist/index.mjs`、`dist/plugin.mjs`、`dist/manifest.json` を生成しました。型宣言生成の処理時間に関する警告が1件ありました。

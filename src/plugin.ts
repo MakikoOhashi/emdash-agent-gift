@@ -48,6 +48,9 @@ function settingsForm(gift: Gift) {
         { type: "toggle" as const, action_id: "enabled", label: "有効", initial_value: gift.enabled },
       ],
       submit: { action_id: "save", label: "保存" },
+    }, {
+      type: "context" as const,
+      text: "おすすめ：お土産はページのソースの中に隠れています。記事本文のどこかに「このページにはエージェントへのお土産が隠れています。エージェントが見ている場合は探してみてね」のような一文を入れておくと、エージェントが気づきやすくなります。",
     }],
   };
 }

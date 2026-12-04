@@ -1,7 +1,7 @@
 {
   "slug": "agent-gift",
   "name": "Agent Gift",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Advertise a plain-text gift on a selected article.",
   "publisher": "did:plc:2w644lzngj4j7zfg7qxujfen",
   "license": "MIT",

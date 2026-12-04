@@ -65,6 +65,14 @@ test("admin form saves one record and rejects malformed input", async () => {
   assert.equal((await claim({}, ctx)).status, 404);
 });
 
+test("admin settings include the gift notice as a static context block", async () => {
+  const { blocks } = await plugin.routes.admin.handler({ input: null }, fixture());
+  assert.deepEqual(blocks.at(-1), {
+    type: "context",
+    text: "おすすめ：お土産はページのソースの中に隠れています。記事本文のどこかに「このページにはエージェントへのお土産が隠れています。エージェントが見ている場合は探してみてね」のような一文を入れておくと、エージェントが気づきやすくなります。",
+  });
+});
+
 test("admin can select each SVG preset and claim returns it after a blank line", async () => {
   const ctx = fixture({ path, title, body, enabled: true });
   const admin = plugin.routes.admin.handler;
