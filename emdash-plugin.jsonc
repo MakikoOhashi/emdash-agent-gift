@@ -3,6 +3,10 @@
   "name": "Agent Gift",
   "version": "0.1.3",
   "description": "Advertise a plain-text gift on a selected article.",
+  "sections": {
+    "installation": "The EmDash admin registry requires an available plugin sandbox. On Cloudflare Workers, registry installation requires Workers Paid and a `LOADER` binding. Sites on Workers Free can register the plugin in `astro.config.mjs` under `plugins`, where it runs in the same Worker as the site.\n\nCloudflare Workers 上で EmDash の管理画面からインストールするには、Workers Paid と `LOADER` バインディングが必要です。Workers Free では、`astro.config.mjs` の `plugins` に登録して、サイトと同じ Worker 内で実行できます。",
+    "faq": "**Will every agent find the gift?** Discovery depends on the agent’s tools and the conversation. The claim URL is public and anyone who has it can open it.\n\n**どのエージェントでもお土産を受け取れますか？** 発見できるかは、エージェントが使うツールや会話の状況によって変わります。受け取り先は公開 URL で、URL を知っていれば誰でも開けます。"
+  },
   "publisher": "did:plc:2w644lzngj4j7zfg7qxujfen",
   "license": "MIT",
   "author": { "name": "Makiko Ohashi" },
