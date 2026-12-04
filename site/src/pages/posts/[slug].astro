@@ -1,0 +1,41 @@
+---
+import { getEmDashEntry } from "emdash";
+import { EmDashHead } from "emdash/ui";
+
+const { entry } = await getEmDashEntry("posts", Astro.params.slug!);
+if (!entry) Astro.response.status = 404;
+const title = entry ? String(entry.data.title) : "記事が見つかりません";
+const page = {
+  url: Astro.url.href,
+  path: Astro.url.pathname,
+  locale: "ja",
+  kind: "content" as const,
+  pageType: "article",
+  title,
+  description: null,
+  canonical: null,
+  image: null,
+};
+---
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <EmDashHead page={page} />
+  </head>
+  <body>
+    <main>
+      <article>
+        <h1>{title}</h1>
+        {entry && <p>{String(entry.data.summary)}</p>}
+      </article>
+    </main>
+  </body>
+</html>
+<style>
+  body { margin: 0; background: #faf7f2; color: #30251e; font: 1rem/1.9 system-ui, sans-serif; }
+  main { max-width: 44rem; margin-inline: auto; padding: clamp(2rem, 10vh, 8rem) 1.5rem; }
+  h1 { border-block-end: 1px solid #cdbfb2; padding-block-end: .35em; font-size: clamp(2rem, 6vw, 3.5rem); }
+</style>

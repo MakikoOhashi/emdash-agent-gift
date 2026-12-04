@@ -1,0 +1,18 @@
+{
+  "name": "agent-gift-site",
+  "private": true,
+  "type": "module",
+  "emdash": { "seed": "seed/seed.json" },
+  "scripts": { "dev": "astro dev --host localhost" },
+  "dependencies": {
+    "agent-gift": "file:..",
+    "@astrojs/cloudflare": "14.3.1",
+    "@astrojs/react": "7.0.0",
+    "@emdash-cms/cloudflare": "1.7.0",
+    "astro": "7.3.2",
+    "emdash": "1.7.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "wrangler": "4.125.0"
+  }
+}

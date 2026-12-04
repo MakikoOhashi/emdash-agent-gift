@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+.emdash/
+.wrangler/
+site/emdash-env.d.ts
+*.log

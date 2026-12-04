@@ -1,0 +1,36 @@
+{
+  "version": "1",
+  "settings": { "title": "珈琲豆ノート" },
+  "collections": [{
+    "slug": "posts",
+    "label": "記事",
+    "labelSingular": "記事",
+    "urlPattern": "/posts/{slug}",
+    "fields": [
+      { "slug": "title", "label": "タイトル", "type": "string", "required": true },
+      { "slug": "summary", "label": "本文", "type": "text" }
+    ]
+  }],
+  "content": {
+    "posts": [
+      {
+        "id": "asagiri-blend",
+        "slug": "asagiri-blend",
+        "status": "published",
+        "data": {
+          "title": "朝霧ブレンド",
+          "summary": "朝霧ブレンドは、やわらかな酸味と黒糖を思わせる甘みが特徴のコーヒー豆です。冷めるにつれて、柑橘のような香りがほどけます。"
+        }
+      },
+      {
+        "id": "evening-roast",
+        "slug": "evening-roast",
+        "status": "published",
+        "data": {
+          "title": "夕凪ロースト",
+          "summary": "夕凪ローストは、カカオのような香ばしさと穏やかな苦みが特徴の深煎りです。ミルクを加えても余韻が続きます。"
+        }
+      }
+    ]
+  }
+}

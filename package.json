@@ -1,0 +1,17 @@
+{
+  "name": "agent-gift",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "workspaces": ["site"],
+  "exports": { ".": "./dist/index.mjs", "./sandbox": "./dist/plugin.mjs" },
+  "scripts": {
+    "build": "emdash-plugin build",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@emdash-cms/plugin-cli": "0.13.8",
+    "emdash": "1.7.0",
+    "playwright": "1.61.1"
+  }
+}
