@@ -1,7 +1,6 @@
 import { pluginResponse, type SandboxedPlugin } from "emdash/plugin";
 import { giftPresets, type GiftSvg } from "./presets.ts";
 
-const claimUrl = "/_emdash/api/plugins/agent-gift/claim";
 const settingsKey = "gift";
 
 interface Gift {
@@ -60,6 +59,7 @@ const plugin: SandboxedPlugin = {
     "page:metadata": async ({ page }, ctx) => {
       const gift = (await ctx.settings.get<Gift>(settingsKey)) ?? initialGift;
       if (!gift.enabled || page.path !== gift.path) return null;
+      const claimUrl = `/_emdash/api/plugins/${ctx.plugin?.id ?? "agent-gift"}/claim`;
       return { kind: "jsonld", id: "agent-gift", graph: { name: gift.title, url: claimUrl } };
     },
   },

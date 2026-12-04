@@ -32,6 +32,12 @@ test("matching enabled article receives only the gift name and claim URL", async
   assert.deepEqual(result, { kind: "jsonld", id: "agent-gift", graph: { name: title, url } });
 });
 
+test("claim URL uses the runtime plugin ID", async () => {
+  const ctx = { ...fixture(), plugin: { id: "some-other-id" } };
+  const result = await metadata({ page: { path } }, ctx);
+  assert.equal(result.graph.url, "/_emdash/api/plugins/some-other-id/claim");
+});
+
 test("disabled gift contributes nothing and claims return an empty 404", async () => {
   const ctx = fixture({ path, title, body, enabled: false });
   assert.equal(await metadata({ page: { path } }, ctx), null);

@@ -193,3 +193,10 @@ claim の `POST` は HTTP 405 でした。管理画面でタイトルを「ロ�
 - プラグインのバージョンを 0.1.1 に更新しました。EmDash は 1.7.0 のままです。
 - `npm test` は既存8件と注記を検証する追加1件の計9件が成功しました。
 - `npm run build` は成功し、`dist/index.mjs`、`dist/plugin.mjs`、`dist/manifest.json` を生成しました。型宣言生成の処理時間に関する警告が1件ありました。
+
+## claim URLのID追随（PLUGIN_TASK5）
+
+- `page:metadata` が JSON-LD に載せる claim URL を `ctx.plugin.id` から組み立てるように変更しました。ID を取得できない場合は `agent-gift` にフォールバックします。
+- プラグインを 0.1.2 に更新し、ロックファイルにも反映しました。EmDash は 1.7.0 です。
+- `npm test` は既存9件と、実行時 ID が `some-other-id` の場合に URL へ反映されることを確認する追加1件の計10件が成功しました。
+- `npm run build` は成功し、`dist/index.mjs`、`dist/plugin.mjs`、`dist/manifest.json` を生成しました。型宣言生成の処理時間に関する警告が1件ありました。
