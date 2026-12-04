@@ -3,10 +3,10 @@
   "name": "Agent Gift",
   "version": "0.1.0",
   "description": "Advertise a plain-text gift on a selected article.",
-  "publisher": "agent-gift-local.invalid",
-  "license": "UNLICENSED",
-  "author": { "name": "Agent Gift Local Test" },
-  "security": { "email": "security@agent-gift-local.invalid" },
+  "publisher": "did:plc:2w644lzngj4j7zfg7qxujfen",
+  "license": "MIT",
+  "author": { "name": "Makiko Ohashi" },
+  "security": { "email": "ohashinaomaki@gmail.com" },
   "capabilities": [],
   "admin": {
     "pages": [{ "path": "/settings", "label": "Agent Gift", "icon": "settings" }]
